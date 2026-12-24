@@ -1,1 +1,10 @@
 *.[mM][pP]3
+toeic-lc-backup*.json
+*.mp3
+*.wav
+*.m4a
+*.onnx
+*.srt
+*.vtt
+*.transcript.*
+
